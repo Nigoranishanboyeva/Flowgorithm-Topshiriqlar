@@ -6,19 +6,19 @@ Mavzu: Algoritmlar, o‘zgaruvchilar va shart operatorlari.
 
 1-topshiriq. Qaysi blok kerak? 
 Vazifa	Blok	Blok ichida nima yoziladi
-a) Yoshini so‘rash	Input	yosh
+                                     a) Yoshini so‘rash	Input	yosh
 b) Narxni 2 barobar oshirish	Assign	narx = narx * 2
-c) Yosh 16 dan katta yoki tengligini tekshirish	If	yosh >= 16
+                                           c) Yosh 16 dan katta yoki tengligini tekshirish	If	yosh >= 16
 d) Xush kelibsiz matnini chiqarish	Output	"Xush kelibsiz!"
-e) Ball o‘zgaruvchisini yaratish	Declare	ball: Integer
+                                   e) Ball o‘zgaruvchisini yaratish	Declare	ball: Integer
 2-topshiriq. Turni tanlang
 Ma’lumot	Tur	Sabab
 a) O‘quvchining ismi	String	Matn
-b) O‘quvchilar soni	Integer	Butun
+                            b) O‘quvchilar soni	Integer	Butun
 c) Bo‘yi (1.62)	Real	Kasr
-d) Telefon raqami	String	Matn
+                         d) Telefon raqami	String	Matn
 e) ID kartasi bormi yoki yo‘qmi	Boolean	Mantiqiy
-f) Haroratning o‘rtacha qiymati	Real	Kasr
+                          f) Haroratning o‘rtacha qiymati	Real	Kasr
 3-topshiriq. Ijrochi bo‘ling
 
 Berilgan algoritm:
